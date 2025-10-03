@@ -1,7 +1,1 @@
-Line 1
-Line 2 - change A
-Line 3 - change B
-Line 4 - new line added
-This is a GPG signed commit test
-Change on main
-Change on branch
+Conflict line from main
