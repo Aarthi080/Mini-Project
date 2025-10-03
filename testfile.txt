@@ -1,8 +1,4 @@
 <<<<<<< HEAD
-<<<<<<< HEAD
 =======
 Conflict from branch
 >>>>>>> conflict-branch2
-=======
-Conflict from branch
->>>>>>> ed78189 (Conflict line on branch)
