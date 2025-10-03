@@ -1,1 +1,1 @@
-Conflict line from branch
+Conflict from branch
